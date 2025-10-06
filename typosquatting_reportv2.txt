@@ -1,0 +1,15 @@
+Potential Typosquatting Report (Optimized)
+================================================================================
+
+SBOM File: sbom.json
+NPM Packages Reference: npm_packages.txt
+Total NPM Packages: 3,606,081
+Maximum Distance Threshold: 2
+Total Direct Dependencies Checked: 843
+Parallel Processes Used: 16
+Optimization: Length-based filtering enabled
+
+================================================================================
+
+Findings:
+
